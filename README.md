@@ -38,25 +38,6 @@
 
 ---
 
-## 💼 Expériences
-
-### 🏥 Technicien Informatique — Stage | *Groupe Profession Santé* — Oct. 2025
-- Maintenance et configuration de machines virtuelles
-- Développement d'une application (panel admin + interface de connexion)
-- Support technique utilisateurs avec orientation cybersécurité
-
-### 🏦 Technicien Informatique — Stage | *BPCE, Paris 13ème* — Juin 2025
-- Maintenance et réparation de PC, support technique collaborateurs
-- Configuration réseau et résolution de problèmes
-- Visite du service sécurité de l'entreprise
-
-### 🖥️ Technicien Informatique — Stage | *IPREC, Paris 10ème* — Juin 2024
-- Maintenance PC, installation réseau, mise en place de postes de travail
-- Câblage réseau dans une salle de formation de 12 PC
-- Orientation cybersécurité via les cours MOOC de l'ANSSI
-
----
-
 ## 🚀 Mes Projets
 
 ### 📚 Booki
@@ -72,11 +53,11 @@ Participation à des compétitions et événements tech.
 
 ## 🧠 Ce que j'apprends en ce moment
 
-- 🔐 Hacking éthique & CTF sur **Root-Me**
+- 🔐 Hacking éthique &  **Root-Me**
 - ⚛️ Développement frontend avec **JS (React)**
 - 🎮 Développement de jeux avec **C#** et **Unity**
 - 🐧 Administration système **Linux**
-- 🛡️ Cybersécurité via les cours **MOOC de l'ANSSI**
+
 
 ---
 
@@ -85,7 +66,7 @@ Participation à des compétitions et événements tech.
 - 🏅 **Brevet National des Collèges** — mention très bien — Juin 2024
 - 📜 **Certification PIX** — Février 2024
 - 🚗 **ASSR** — Février 2024
-
+- 🛡️ Cybersécurité via les cours **MOOC de l'ANSSI**
 ---
 
 ## 📫 Me contacter
